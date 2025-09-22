@@ -1,7 +1,9 @@
+import { FilterStatus } from '@/Types/FilterStatus';
 import { Image, View } from 'react-native';
 import { Button } from '@/components/Button';
-import { styles } from './styles';
+import { Filter } from '@/components/Filter';
 import { Input } from '@/components/Input/Index';
+import { styles } from './styles';
 
 export default function Home() {
   return (
@@ -14,7 +16,8 @@ export default function Home() {
       </View>
 
       <View style={styles.content}>
-        
+        <Filter status={FilterStatus.DONE} isActive={true} />
+        <Filter status={FilterStatus.PENDING} isActive={false} />
       </View>
     </View>
   );

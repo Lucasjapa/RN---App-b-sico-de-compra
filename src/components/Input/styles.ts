@@ -1,7 +1,6 @@
 import { StyleSheet } from 'react-native';
 
 export const styles = StyleSheet.create({
-
   container: {
     backgroundColor: '#FFF',
     paddingHorizontal: 16,
@@ -11,5 +10,4 @@ export const styles = StyleSheet.create({
     borderWidth: 1,
     borderColor: '#c3c5cb',
   },
-
 });
